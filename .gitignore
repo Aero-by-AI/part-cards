@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+*.gguf
+*.tmp
+part_cards/geradas.json
+tensor_names/
